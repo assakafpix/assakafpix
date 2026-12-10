@@ -11,10 +11,11 @@ Vulnerability research on self-hosted open source, coordinated disclosure.
 
 <!-- ADVISORIES:START -->
 
-32 advisories: 3 Critical, 12 High, 16 Medium, 1 Low.
+33 advisories: 4 Critical, 12 High, 16 Medium, 1 Low.
 
 | Advisory | Project | CVSS | Class |
 |:---|:---|:---|:---|
+| [CVE-2026-147367](https://github.com/moby/buildkit/security/advisories/GHSA-43mw-2ggh-m759) | `buildkit` | ![9.9 Critical](https://img.shields.io/badge/9.9-Critical-8b1a1a?style=flat-square) | Arbitrary file write as root on the builder via a predictable staging file name (CWE-377) |
 | [CVE-2026-52848](https://assakaf.com/articles/glpi-mfa-bypass-request-uri/) | `glpi` | ![9.2 Critical](https://img.shields.io/badge/9.2-Critical-8b1a1a?style=flat-square) | MFA bypass (CWE-287) |
 | [GHSA-5rq2-4mjm-m7q2](https://github.com/Budibase/budibase/security/advisories/GHSA-5rq2-4mjm-m7q2) | `budibase` | ![9.1 Critical](https://img.shields.io/badge/9.1-Critical-8b1a1a?style=flat-square) | Unauthenticated automation execution via User-Agent trust (CWE-807) |
 | [GHSA-jp85-8jq5-9gv6](https://github.com/requarks/wiki/security/advisories/GHSA-jp85-8jq5-9gv6) | `wiki.js` | ![9.0 Critical](https://img.shields.io/badge/9.0-Critical-8b1a1a?style=flat-square) | Stored XSS to administrator account creation (CWE-79) |
