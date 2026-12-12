@@ -11,7 +11,7 @@ Vulnerability research on self-hosted open source, coordinated disclosure.
 
 <!-- ADVISORIES:START -->
 
-33 advisories: 4 Critical, 12 High, 16 Medium, 1 Low.
+34 advisories: 4 Critical, 12 High, 16 Medium, 2 Low.
 
 | Advisory | Project | CVSS | Class |
 |:---|:---|:---|:---|
@@ -54,6 +54,7 @@ Vulnerability research on self-hosted open source, coordinated disclosure.
 | [CVE-2026-111361](https://github.com/podman-container-tools/container-libs/security/advisories/GHSA-pggw-qqjf-6cxw) | `container-libs` | ![4.6 Medium](https://img.shields.io/badge/4.6-Medium-d4a72c?style=flat-square) | Image digest and signature validation bypass (CWE-345) |
 | [GHSA-5539-6c4x-464h](https://github.com/requarks/wiki/security/advisories/GHSA-5539-6c4x-464h) | `wiki.js` | ![4.3 Medium](https://img.shields.io/badge/4.3-Medium-d4a72c?style=flat-square) | Page title disclosure via glossary terms (CWE-863) |
 | [CVE-2026-121751](https://github.com/nvm-sh/nvm/security/advisories/GHSA-7prg-rw9c-82h7) | `nvm` | ![3.1 Low](https://img.shields.io/badge/3.1-Low-6e7781?style=flat-square) | Mirror-supplied version string to shell arithmetic evaluation (CWE-78) |
+| [CVE-2026-130026](https://github.com/nvm-sh/nvm/security/advisories/GHSA-p2mr-6mr4-wh65) | `nvm` | ![3.1 Low](https://img.shields.io/badge/3.1-Low-6e7781?style=flat-square) | Archive extraction outside the target directory when `--strip-components` exposes an absolute path (CWE-22) |
 
 </details>
 <!-- ADVISORIES:END -->
