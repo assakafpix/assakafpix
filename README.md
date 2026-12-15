@@ -11,7 +11,7 @@ Vulnerability research on self-hosted open source, coordinated disclosure.
 
 <!-- ADVISORIES:START -->
 
-34 advisories: 3 Critical, 12 High, 17 Medium, 2 Low.
+35 advisories: 3 Critical, 13 High, 17 Medium, 2 Low.
 
 | Advisory | Project | CVSS | Class |
 |:---|:---|:---|:---|
@@ -32,6 +32,7 @@ Vulnerability research on self-hosted open source, coordinated disclosure.
 | [GHSA-whp2-qr7v-7cf3](https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-whp2-qr7v-7cf3) | `seaweedfs` | ![8.1 High](https://img.shields.io/badge/8.1-High-cf222e?style=flat-square) | Object Lock bypass on bucket deletion (CWE-863) |
 | [GHSA-g293-vf99-xv36](https://github.com/directus/directus/security/advisories/GHSA-g293-vf99-xv36) | `directus` | ![7.5 High](https://img.shields.io/badge/7.5-High-cf222e?style=flat-square) | Anonymous DoS via alias amplification (CWE-770) |
 | [CVE-2026-110932](https://access.redhat.com/security/cve/cve-2026-110932) | `keycloak` | ![7.5 High](https://img.shields.io/badge/7.5-High-cf222e?style=flat-square) | Unauthenticated disk exhaustion via theme gzip cache (CWE-400) |
+| [CVE-2026-112206](https://access.redhat.com/security/cve/cve-2026-112206) | `keycloak` | ![7.5 High](https://img.shields.io/badge/7.5-High-cf222e?style=flat-square) | Unauthenticated heap exhaustion via pushed authorization requests (CWE-400) |
 | [CVE-2026-130647](https://github.com/fastify/fastify-http-proxy/security/advisories/GHSA-6fhg-8r33-fcww) | `fastify-http-proxy` | ![7.5 High](https://img.shields.io/badge/7.5-High-cf222e?style=flat-square) | Denial of service via a pipelined WebSocket upgrade (CWE-248) |
 | [CVE-2026-142596](https://github.com/Automattic/mongoose/security/advisories/GHSA-xfcm-rmv3-crmq) | `mongoose` | ![7.5 High](https://img.shields.io/badge/7.5-High-cf222e?style=flat-square) | `sanitizeProjection` bypass exposes fields deselected with `select: false` (CWE-200) |
 | [GHSA-59xh-5vwx-4c4q](https://assakaf.com/articles/paperless-ngx-privesc/) | `paperless-ngx` | ![7.1 High](https://img.shields.io/badge/7.1-High-cf222e?style=flat-square) | Privilege escalation to superuser (CWE-697) |
