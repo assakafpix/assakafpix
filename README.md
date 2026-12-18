@@ -11,10 +11,11 @@ Vulnerability research on self-hosted open source, coordinated disclosure.
 
 <!-- ADVISORIES:START -->
 
-35 advisories: 3 Critical, 13 High, 17 Medium, 2 Low.
+37 advisories: 4 Critical, 13 High, 18 Medium, 2 Low.
 
 | Advisory | Project | CVSS | Class |
 |:---|:---|:---|:---|
+| [CVE-2026-144836](https://github.com/rancher/fleet/security/advisories/GHSA-qx96-p7vp-3ghj) | `fleet` | ![9.4 Critical](https://img.shields.io/badge/9.4-Critical-8b1a1a?style=flat-square) | Privilege escalation to Rancher management cluster admin via a kubeconfig `exec` plugin (CWE-829) |
 | [CVE-2026-52848](https://assakaf.com/articles/glpi-mfa-bypass-request-uri/) | `glpi` | ![9.2 Critical](https://img.shields.io/badge/9.2-Critical-8b1a1a?style=flat-square) | MFA bypass (CWE-287) |
 | [GHSA-5rq2-4mjm-m7q2](https://github.com/Budibase/budibase/security/advisories/GHSA-5rq2-4mjm-m7q2) | `budibase` | ![9.1 Critical](https://img.shields.io/badge/9.1-Critical-8b1a1a?style=flat-square) | Unauthenticated automation execution via User-Agent trust (CWE-807) |
 | [GHSA-jp85-8jq5-9gv6](https://github.com/requarks/wiki/security/advisories/GHSA-jp85-8jq5-9gv6) | `wiki.js` | ![9.0 Critical](https://img.shields.io/badge/9.0-Critical-8b1a1a?style=flat-square) | Stored XSS to administrator account creation (CWE-79) |
@@ -47,6 +48,7 @@ Vulnerability research on self-hosted open source, coordinated disclosure.
 | [CVE-2026-77074](https://github.com/n8n-io/n8n/security/advisories/GHSA-233r-fpgw-fx8x) | `n8n` | ![6.0 Medium](https://img.shields.io/badge/6.0-Medium-d4a72c?style=flat-square) | Node parameter injection to blind SSRF (CWE-918) |
 | [GHSA-74j8-43gw-p2pr](https://github.com/requarks/wiki/security/advisories/GHSA-74j8-43gw-p2pr) | `wiki.js` | ![5.9 Medium](https://img.shields.io/badge/5.9-Medium-d4a72c?style=flat-square) | Page source disclosure in the edit suggestion queue (CWE-862) |
 | [CVE-2026-140007](https://github.com/isaacs/minimatch/security/advisories/GHSA-hqmv-qgp3-jx75) | `minimatch` | ![5.9 Medium](https://img.shields.io/badge/5.9-Medium-d4a72c?style=flat-square) | Memory exhaustion via the global pattern cache (CWE-400) |
+| [GHSA-5r2g-5pfx-4x5m](https://github.com/isaacs/nonrecursive-glob-match/security/advisories/GHSA-5r2g-5pfx-4x5m) | `nonrecursive-glob-match` | ![5.9 Medium](https://img.shields.io/badge/5.9-Medium-d4a72c?style=flat-square) | CPU exhaustion in minimatch 11's glob engine via nested negations (CWE-407) |
 | [CVE-2026-121746](https://github.com/nvm-sh/nvm/security/advisories/GHSA-8qjx-8r8m-mpqh) | `nvm` | ![5.5 Medium](https://img.shields.io/badge/5.5-Medium-d4a72c?style=flat-square) | Symlink following to arbitrary file overwrite (CWE-59) |
 | [GHSA-vqrf-cjv6-rf89](https://github.com/docmost/docmost/security/advisories/GHSA-vqrf-cjv6-rf89) | `docmost` | ![5.3 Medium](https://img.shields.io/badge/5.3-Medium-d4a72c?style=flat-square) | Unauthenticated cross-tenant disclosure (CWE-285) |
 | [GHSA-35c7-6872-jrh6](https://github.com/requarks/wiki/security/advisories/GHSA-35c7-6872-jrh6) | `wiki.js` | ![5.3 Medium](https://img.shields.io/badge/5.3-Medium-d4a72c?style=flat-square) | Draft and scheduled page disclosure (CWE-200) |
