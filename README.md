@@ -22,7 +22,7 @@ Vulnerability research on self-hosted open source, coordinated disclosure.
 | [GHSA-jp85-8jq5-9gv6](https://github.com/requarks/wiki/security/advisories/GHSA-jp85-8jq5-9gv6) | `wiki.js` | ![9.0 Critical](https://img.shields.io/badge/9.0-Critical-8b1a1a?style=flat-square) | Stored XSS to administrator account creation (CWE-79) |
 | [CVE-2026-117635](https://escape.tech/blog/escape-research-found-a-scope-bypass-that-made-gitea-s-restricted-tokens-full-admins-it-s-now-cve-2026-117635/) | `gitea` | ![8.1 High](https://img.shields.io/badge/8.1-High-cf222e?style=flat-square) | Token scope bypass on the admin API (CWE-284) |
 | [CVE-2026-147367](https://escape.tech/blog/escape-research-found-that-a-buildkit-client-could-write-root-files-on-the-build-host-its-now-cve-2026-147367/) | `buildkit` | ![7.3 High](https://img.shields.io/badge/7.3-High-cf222e?style=flat-square) | Arbitrary file write as root on the builder via a predictable staging file name (CWE-377) |
-| [CVE-2026-130388](https://grafana.com/security/security-advisories/cve-2026-130388/) | `grafana` | ![7.1 High](https://img.shields.io/badge/7.1-High-cf222e?style=flat-square) | Editor privilege escalation to dashboard Admin via folder move inheritance (CWE-863) |
+| [CVE-2026-130388](https://assakaf.com/articles/grafana-dashboard-move-admin-escalation/) | `grafana` | ![7.1 High](https://img.shields.io/badge/7.1-High-cf222e?style=flat-square) | Editor privilege escalation to dashboard Admin via folder move inheritance (CWE-863) |
 | [CVE-2026-59206](https://assakaf.com/articles/n8n-prototype-pollution-auth-bypass/) | `n8n` | ![7.1 High](https://img.shields.io/badge/7.1-High-cf222e?style=flat-square) | Prototype pollution to data disclosure (CWE-1321) |
 
 <details>
